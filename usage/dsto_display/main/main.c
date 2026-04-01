@@ -311,7 +311,7 @@ void app_main(void)
         lv_label_set_long_mode(label_list, LV_LABEL_LONG_WRAP);
         lv_obj_set_width(label_list, 128);
         lv_obj_align(label_list, LV_ALIGN_TOP_LEFT, 0, 0);
-        lv_obj_set_style_text_font(label_list, &lv_font_montserrat_10, 0);
+        lv_obj_set_style_text_font(label_list, &lv_font_montserrat_14, 0);
         lv_label_set_text(label_list, "Waiting for UWB...");
         lvgl_port_unlock();
     }
