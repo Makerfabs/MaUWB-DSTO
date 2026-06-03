@@ -1,0 +1,11 @@
+
+
+==================
+
+0x0 			"SSD1306_UART_V1.0.ino.bootloader.bin" 
+0x8000 		"SSD1306_UART_V1.0.ino.partitions.bin" 
+0xe000 		"boot_app0.bin" 
+0x10000 		"SSD1306_UART_V1.0.ino.bin" 
+
+==================
+
